@@ -2,7 +2,7 @@ const { CloudUploader } = require('@clouduploader/clouduploader-js');
 
 // CloudUploader Configuration
 const UPLOADER_CONFIG = {
-    apiKey: 'cu_bceafda9a482a04f1a42dd7d63c970cb',
+    apiKey: '',
   baseUrl: 'http://localhost:8080',
   storage: 'r2',
   maxParallelUploads: 5,
